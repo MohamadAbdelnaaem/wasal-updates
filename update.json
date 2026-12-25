@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/v30/Wasal.apk",
-  "notes": "v30: التحديث بقى بييجي من داخل التطبيق نفسه من غير أي إعداد. نفس الكاش والصلاحيات المحفوظة، والقائمة الجانبية والإشعار وزر التحديث.",
-  "sha256": "2031bc1369509dd360dc7362eb10c778b2b609064e59613d2515ef64bb3abbc6",
-  "size": 23177323
+  "versionCode": 31,
+  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/v31/Wasal.apk",
+  "notes": "v31: كارت الهاتف التابع بقى بيقول الحقيقة - التحويل لو متوقف مش بيقول إن المزامنة تمت، الأرقام بقت أرقام النهاردة الحقيقية، ومكتوب مين قفل التحويل وامتى.",
+  "sha256": "7482cdb8e7ce4d7f7012f04a16f64fd2a225178b0f9560e1107f26c806af18e5",
+  "size": 23193700
 }
