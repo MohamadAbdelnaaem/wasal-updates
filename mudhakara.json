@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.3",
-  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/m-9/Mudhakara.apk",
-  "size": 5280450,
-  "sha256": "6912c2ad7b488990febe29456e90ea5a7a28e9699404232f84af4d67065438c6",
-  "notes": "ما الجديد في ٠.٥.٣:\n- التوكنز (M0): كل ألوان «حِبر» ومقاييسه في ملف واحد، وصفحة عيّنة في الإعدادات.\n- مدخل «التحقق من التحديثات» بحالاته.\n- لوحة القلم تفتح باللمس وتقفل أول ما تكتب.\n- شريط أدوات أنظف: ستة عناصر.\n- بحث الصور من ويكيميديا كومنز وإدراجها مع نسبة المصدر."
+  "versionCode": 10,
+  "versionName": "0.5.4",
+  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/m-10/Mudhakara.apk",
+  "size": 5285378,
+  "sha256": "a91b94edca9eb0b8a94fa60742f6651ccae1b1668f76925dda58a82c8c8182ca",
+  "notes": "ما الجديد في ٠.٥.٤:\n- فحص التحديث عند الفتح، وشريط فوق المكتبة: الإصدار الجديد وزر تثبيت، أو تعذّر الفحص وزر إعادة المحاولة.\n- معرض المكوّنات (M1) بحالات كل مكوّن."
 }
