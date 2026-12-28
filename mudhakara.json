@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/m-15/Mudhakara.apk",
-  "size": 5642258,
-  "sha256": "9987a9e33758fe3237527e47b1c5bb0539a595555889ceaee17beffd58993c89",
+  "versionCode": 16,
+  "versionName": "0.7.3",
+  "apkUrl": "https://github.com/MohamadAbdelnaaem/wasal-updates/releases/download/m-16/Mudhakara.apk",
+  "size": 5662902,
+  "sha256": "9a0eb7a237b6ca4474a029bedda512354532510f08214f1f6e38740d1661966b",
   "notes": "ما الجديد في ٠.٧.٢:\n- رأس المكتبة اتعاد على التصميم: مكتبتك · استيراد · كشكول جديد، وتحته البحث والترتيب، وتحته الوسوم — ومفيش أي عنصر بيتقص على أي عرض.\n- راحة اليد: إعداد «القلم فقط» في الإعدادات تحت الحبر — بيتجاهل راحة اليد ويكتب بالقلم بس، وبيشتغل مع القلم العادي والفعّال.\n- سجل لمسات للتشخيص لو لسه فيه تداخل."
 }
